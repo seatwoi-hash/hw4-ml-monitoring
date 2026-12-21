@@ -1,0 +1,11 @@
+groups:
+  - name: credit_model
+    rules:
+      - alert: LowF1Score
+        expr: model_f1_score{job="credit_model"} < 0.75
+        for: 30s
+        labels:
+          severity: warning
+        annotations:
+          summary: "F1 модели credit-g ниже 0.75 в течение 30 секунд"
+          description: "Текущее значение {{ $value }}"

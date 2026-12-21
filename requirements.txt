@@ -1,0 +1,9 @@
+catboost==1.2.8
+evidently==0.7.15
+pandas==2.2.3
+numpy==1.26.4
+scikit-learn==1.6.1
+prometheus-client
+ipykernel
+nbclient
+nbformat
