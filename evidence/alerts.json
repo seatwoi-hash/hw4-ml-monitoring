@@ -1,0 +1,1 @@
+{"status":"success","data":{"alerts":[{"labels":{"alertname":"LowF1Score","instance":"host.docker.internal:18004","job":"credit_model","severity":"warning"},"annotations":{"description":"Текущее значение 0.739946380697051","summary":"F1 модели credit-g ниже 0.75 в течение 30 секунд"},"state":"firing","activeAt":"2026-12-21T12:34:42.441888099Z","value":"7.39946380697051e-01"}]}}

@@ -1,0 +1,1 @@
+{"status":"success","data":{"resultType":"vector","result":[{"metric":{"__name__":"model_f1_score","instance":"host.docker.internal:18004","job":"credit_model"},"value":[1797856473.532,"0.8442437923250564"]}]}}
