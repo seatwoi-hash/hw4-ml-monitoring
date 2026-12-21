@@ -1,5 +1,7 @@
 # ДЗ 4. Мониторинг модели credit-g
 
+**[Открыть интерактивный отчёт Evidently](https://seatwoi-hash.github.io/hw4-ml-monitoring/drift_report.html)**
+
 Откройте выполненный monitoring.ipynb в VS Code или Jupyter. Подробный отчёт Evidently находится в drift_report.html. Сеть для чтения данных не нужна. Файл credit-g.arff взят из [OpenML 31](https://www.openml.org/d/31), оригинал — Hans Hofmann, UCI German Credit.
 
 ## Повторный запуск на macOS с Docker Desktop
